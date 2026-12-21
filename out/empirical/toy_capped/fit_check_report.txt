@@ -1,0 +1,17 @@
+Monte Carlo with 50000 paths at the calibrated parameters against market quotes inside the plotted k range, model interpolated linearly in k
+2020-01-15 SPX expiry 2020-01-27 (T 0.033): 107 quotes, RMSE against mid 0.0297, share inside bid-ask 3%
+2020-01-15 SPX expiry 2020-02-03 (T 0.052): 99 quotes, RMSE against mid 0.0118, share inside bid-ask 6%
+2020-01-15 SPX expiry 2020-02-10 (T 0.071): 97 quotes, RMSE against mid 0.0125, share inside bid-ask 10%
+2020-01-15 SPX expiry 2020-02-18 (T 0.093): 92 quotes, RMSE against mid 0.0226, share inside bid-ask 0%
+2020-01-15 VIX expiry 2020-01-29 (T 0.038): 8 quotes, RMSE against mid 0.4985, share inside bid-ask 25%
+2020-01-15 VIX expiry 2020-02-05 (T 0.058): 10 quotes, RMSE against mid 0.3269, share inside bid-ask 30%
+2020-01-15 VIX expiry 2020-02-12 (T 0.077): 9 quotes, RMSE against mid 0.2486, share inside bid-ask 44%
+2020-01-15 VIX expiry 2020-02-19 (T 0.096): 9 quotes, RMSE against mid 0.2037, share inside bid-ask 0%
+2020-03-16 SPX expiry 2020-03-27 (T 0.030): 62 quotes, RMSE against mid 0.0270, share inside bid-ask 34%
+2020-03-16 SPX expiry 2020-04-03 (T 0.049): 62 quotes, RMSE against mid 0.0287, share inside bid-ask 26%
+2020-03-16 SPX expiry 2020-04-09 (T 0.066): 61 quotes, RMSE against mid 0.0275, share inside bid-ask 18%
+2020-03-16 SPX expiry 2020-04-17 (T 0.088): 80 quotes, RMSE against mid 0.0343, share inside bid-ask 18%
+2020-03-16 VIX expiry 2020-04-01 (T 0.044): 10 quotes, RMSE against mid 0.1711, share inside bid-ask 70%
+2020-03-16 VIX expiry 2020-04-08 (T 0.063): 10 quotes, RMSE against mid 0.1068, share inside bid-ask 100%
+2020-03-16 VIX expiry 2020-04-15 (T 0.082): 10 quotes, RMSE against mid 0.0817, share inside bid-ask 20%
+2020-03-16 VIX expiry 2020-04-22 (T 0.101): 10 quotes, RMSE against mid 0.0649, share inside bid-ask 100%

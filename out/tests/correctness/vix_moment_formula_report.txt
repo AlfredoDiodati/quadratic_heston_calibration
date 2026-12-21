@@ -1,0 +1,13 @@
+omega [1.     1.2    0.35   0.2    0.0025], window 0.08, 20000 inner paths, 99% intervals
+state 0: Z_0 = +0.000, closed-form VIX^2 0.031396
+  dt 0.0001: Monte-Carlo 0.030400 +- 0.001733, relative gap +3.17%, inside: True
+  dt 2e-05: Monte-Carlo 0.030760 +- 0.001467, relative gap +2.03%, inside: True
+state 1: Z_0 = +0.043, closed-form VIX^2 0.030532
+  dt 0.0001: Monte-Carlo 0.029594 +- 0.001475, relative gap +3.07%, inside: True
+  dt 2e-05: Monte-Carlo 0.030591 +- 0.001922, relative gap -0.20%, inside: True
+state 2: Z_0 = -0.071, closed-form VIX^2 0.037449
+  dt 0.0001: Monte-Carlo 0.035873 +- 0.001459, relative gap +4.21%, inside: False
+  dt 2e-05: Monte-Carlo 0.038132 +- 0.002270, relative gap -1.83%, inside: True
+state 3: Z_0 = -0.061, closed-form VIX^2 0.034788
+  dt 0.0001: Monte-Carlo 0.035080 +- 0.002199, relative gap -0.84%, inside: True
+  dt 2e-05: Monte-Carlo 0.034709 +- 0.002358, relative gap +0.23%, inside: True

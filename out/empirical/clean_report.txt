@@ -1,0 +1,2 @@
+SPX: 904649 out-of-the-money quotes, 250 quote dates, 21 expiries per date (median), bid implied vol missing for 0.0% of quotes
+VIX: 36637 out-of-the-money quotes, 250 quote dates, 7 expiries per date (median), bid implied vol missing for 0.0% of quotes

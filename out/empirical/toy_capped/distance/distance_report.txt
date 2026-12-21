@@ -1,0 +1,14 @@
+scale toy: 250 market dates against 8000 training draws; reference: 500 simulated test draws
+median RMSE to the nearest training draw (market | simulated test reference):
+  SPX alone: 0.0100 | 0.0104
+  VIX alone: 0.0327 | 0.0284
+  joint, SPX part: 0.0322 | 0.0298
+  joint, VIX part: 0.0533 | 0.0431
+share of market dates whose joint nearest distance exceeds the 99% quantile of the reference: SPX part 0%, VIX part 0%
+median calibrated MtP RMSE on the same dates: SPX 0.0249, VIX 0.0699
+percentile of the market feature among training draws (median over dates, 10% and 90% quantiles over dates):
+  SPX at-the-money vol, T 0.03: market median 0.209, training median 0.473; percentile 6 (0 to 39)
+  SPX skew iv(-0.05) - iv(0.05), T 0.03: market median 0.097, training median 0.093; percentile 51 (46 to 61)
+  SPX term slope at the money, T 0.09 - T 0.03: market median 0.011, training median -0.131; percentile 95 (78 to 98)
+  VIX at-the-money vol, T 0.03: market median 1.237, training median 1.730; percentile 32 (23 to 53)
+  VIX skew iv(0.21) - iv(-0.1), T 0.03: market median 0.450, training median 0.481; percentile 44 (7 to 63)

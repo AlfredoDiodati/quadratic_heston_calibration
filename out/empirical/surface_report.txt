@@ -1,0 +1,3 @@
+SPX: 1996 SVI slices, median 8 per date, median fit RMSE in implied vol 0.0039, median share of fitted vols inside the bid-ask interval 39.5%
+VIX: 1236 SVI slices, median 5 per date, median fit RMSE in implied vol 0.0239, median share of fitted vols inside the bid-ask interval 100.0%
+dates with both surfaces: 250

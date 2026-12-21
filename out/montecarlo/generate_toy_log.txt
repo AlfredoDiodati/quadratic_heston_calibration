@@ -1,0 +1,22 @@
+train draws 0-500 done in 47.9 s
+train draws 500-1000 done in 50.1 s
+train draws 1000-1500 done in 51.0 s
+train draws 1500-2000 done in 49.2 s
+train draws 2000-2500 done in 49.8 s
+train draws 2500-3000 done in 49.7 s
+train draws 3000-3500 done in 52.2 s
+train draws 3500-4000 done in 50.6 s
+train draws 4000-4500 done in 51.9 s
+train draws 4500-5000 done in 51.4 s
+train draws 5000-5500 done in 51.6 s
+train draws 5500-6000 done in 51.9 s
+train draws 6000-6500 done in 51.6 s
+train draws 6500-7000 done in 52.1 s
+train draws 7000-7500 done in 50.7 s
+train draws 7500-8000 done in 49.9 s
+train: 8000 draws, 1101 with at least one implied vol that could not be inverted
+validation draws 0-500 done in 45.9 s
+validation draws 500-1000 done in 46.9 s
+validation: 1000 draws, 138 with at least one implied vol that could not be inverted
+test draws 0-500 done in 50.0 s
+test: 500 draws, 62 with at least one implied vol that could not be inverted

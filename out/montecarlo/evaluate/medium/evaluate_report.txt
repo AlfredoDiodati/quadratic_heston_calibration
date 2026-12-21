@@ -1,0 +1,9 @@
+scale medium: 2500 test draws, 10000 Monte-Carlo paths per draw; missing implied vols: SPX 0.59%, VIX 0.96% of grid points
+SPX pricing: mean absolute network error 0.0065, mean Monte-Carlo half interval 0.0113, share of grid points where the network is inside the Monte-Carlo interval 79.4%
+VIX pricing: mean absolute network error 0.0452, mean Monte-Carlo half interval 0.0613, share of grid points where the network is inside the Monte-Carlo interval 65.1%
+calibration on 2080 complete test draws (420 dropped)
+MtP calibration: 100.0% converged by the L-BFGS-B criterion, median projected gradient norm 6.34e-03, max 1.88e+00
+PtM median NAE: lambda 0.075, eta 0.176, a 0.091, b 0.073, c 0.036, z0_1 0.070, z0_2 0.069, z0_3 0.071, z0_4 0.072, z0_5 0.069, z0_6 0.067, z0_7 0.055, z0_8 0.042, z0_9 0.049, z0_10 0.055
+PtM median RMSE: SPX 0.0119, VIX 0.0476
+MtP median NAE: lambda 0.179, eta 0.271, a 0.157, b 0.171, c 0.095, z0_1 0.207, z0_2 0.142, z0_3 0.246, z0_4 0.229, z0_5 0.183, z0_6 0.163, z0_7 0.328, z0_8 0.130, z0_9 0.155, z0_10 0.125
+MtP median RMSE: SPX 0.0039, VIX 0.0122

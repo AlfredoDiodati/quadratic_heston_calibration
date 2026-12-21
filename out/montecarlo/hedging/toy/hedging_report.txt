@@ -1,0 +1,9 @@
+omega [1.     1.2    0.35   0.2    0.0025], S_0 100.0, K 98.0, T 0.08, step 0.00125, 5000 hedging paths
+P_0 by Monte Carlo over 50000 paths: 2.9343 +- 0.0195 (paper: 2.9)
+share of factor values Z^i_t along the paths outside [-0.5, 0.5], where NN_SPX^MtP was trained: 0.0%
+NN_DML: 20 epochs, final validation loss 1.085
+no hedge at all: J_T standard deviation 2.226
+NN_DML, rebalancing every 0.00125: J_T mean -0.001, standard deviation 0.824, 1% and 99% quantiles -1.601 +1.700
+NN_SPX^MtP, rebalancing every 0.00125: J_T mean -0.003, standard deviation 0.290, 1% and 99% quantiles -0.956 +0.606
+NN_DML, rebalancing every 0.00375: J_T mean -0.001, standard deviation 0.826, 1% and 99% quantiles -1.613 +1.751
+NN_SPX^MtP, rebalancing every 0.00375: J_T mean -0.004, standard deviation 0.411, 1% and 99% quantiles -1.471 +0.770

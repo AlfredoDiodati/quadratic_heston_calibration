@@ -1,0 +1,17 @@
+gamma_10 at alpha 0.51, n 10, x_star 3.92: 542.32 (paper: 542.32)
+log c_i: [-3.83 -3.16 -2.49 -1.82 -1.15 -0.48  0.19  0.86  1.53  2.2 ]
+log gamma_i: [-6.   -4.63 -3.27 -1.9  -0.53  0.83  2.2   3.56  4.93  6.3 ]
+exact L2(0, 0.1) distance between K^10 and K, alpha 0.51, as a function of x_star (no interior minimum):
+x_star 2: 3.8110
+x_star 3.92: 3.6822
+x_star 10: 3.5198
+x_star 30: 3.3620
+x_star 100: 3.2501
+x_star minimising the L2 distance on 1000 equally spaced points of [0.001, 0.1], paper Figure A.1 in brackets:
+n 5 alpha 0.51: 13.15 (18.71)
+n 10 alpha 0.51: 4.31 (3.92)
+n 20 alpha 0.51: 2.22 (2.1)
+n 50 alpha 0.51: 1.44 (1.45)
+n 100 alpha 0.51: 1.26 (1.26)
+n 10 alpha 0.6: 4.28 (3.94)
+n 10 alpha 0.7: 5.57 (5.59)

@@ -1,0 +1,6 @@
+scale medium
+MtP networks: 40000 training and 5000 validation draws; missing implied vols: SPX 0.56%, VIX 0.91% of training grid points
+PtM network: 33530 complete training draws (6470 dropped), 4164 complete validation draws (836 dropped)
+mtp_spx: 105 epochs, best epoch 99, stopped early True, best validation MSE (standardised units) 0.003921
+mtp_vix: 73 epochs, best epoch 67, stopped early True, best validation MSE (standardised units) 0.01188
+ptm: 150 epochs, best epoch 149, stopped early False, best validation MSE (standardised units) 0.08482

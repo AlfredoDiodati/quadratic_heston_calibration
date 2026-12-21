@@ -1,0 +1,2 @@
+10000 paths: surfaces median 81.1 ms (min 70.0), of which simulation median 25.0 ms
+50000 paths: surfaces median 246.9 ms (min 236.0), of which simulation median 70.9 ms

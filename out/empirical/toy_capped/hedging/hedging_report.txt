@@ -1,0 +1,12 @@
+call_2020-02-21_3350: hedged 2020-01-21 to 2020-02-20 (22 quote dates), S 3321 -> 3373, P 24.64 -> 25.65, first-day omega [0.5, 1.5, 0.1, 0.2921, 0.0001], Black-Scholes vol 0.0963
+  share of quote dates with S outside the NN_DML training box: 0%; with a factor outside it: 0%
+  share of quote dates with a factor outside [-0.5, 0.5], where NN_SPX^MtP was trained: 41%
+  NN_SPX^MtP: first delta 0.408, J^delta_T -0.130, J^P_T +0.041, J_T -0.171 (units of P_0)
+  NN_DML: first delta 0.404, J^delta_T +0.046, J^P_T +0.041, J_T +0.005 (units of P_0)
+  BS: first delta 0.384, J^delta_T -0.240, J^P_T +0.041, J_T -0.281 (units of P_0)
+call_2020-03-20_3400: hedged 2020-02-20 to 2020-03-19 (21 quote dates), S 3373 -> 2410, P 30.70 -> 0.03, first-day omega [0.5, 1.5, 0.1011, 0.3371, 0.0001], Black-Scholes vol 0.1127
+  share of quote dates with S outside the NN_DML training box: 24%; with a factor outside it: 19%
+  share of quote dates with a factor outside [-0.5, 0.5], where NN_SPX^MtP was trained: 95%
+  NN_SPX^MtP: first delta 0.460, J^delta_T -1.907, J^P_T -0.999, J_T -0.908 (units of P_0)
+  NN_DML: first delta 0.407, J^delta_T -2.164, J^P_T -0.999, J_T -1.165 (units of P_0)
+  BS: first delta 0.406, J^delta_T -1.622, J^P_T -0.999, J_T -0.622 (units of P_0)

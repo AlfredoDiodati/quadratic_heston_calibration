@@ -1,0 +1,3 @@
+maximum relative difference between pathwise and finite-difference derivatives: 1.92e-06
+maximum relative difference between simulate_pathwise and simulate: 1.59e-15
+pass: True

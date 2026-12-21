@@ -1,0 +1,4 @@
+scale toy: 250 dates calibrated
+converged by the L-BFGS-B criterion: 100.0%, median projected gradient norm 1.56e-04
+median RMSE: SPX 0.0332, VIX 0.0711 (implied-vol units, network surface against the market grid)
+share of dates with the parameter at a bound of the sampling box: lambda 80%, eta 54%, a 10%, b 4%, c 89%, z0_1 81%, z0_2 21%, z0_3 9%, z0_4 71%, z0_5 80%, z0_6 74%, z0_7 25%, z0_8 0%, z0_9 77%, z0_10 2%
